@@ -45,6 +45,22 @@ Answer
 - Qwen 2.5
 - nomic-embed-text
 
+## ⚙️ Setup
+#1. Install Python dependencies
+pip install -r requirements.txt
+#2. Install Ollama models
+ollama pull qwen2.5
+ollama pull nomic-embed-text
+#3. Add your documents
+
+Place your PDF files inside:
+
+data/documents/
+#4. Run ingestion
+python ingest.py
+#5. Ask questions
+python rag.py
+
 ## Project Structure
 
 ```text
