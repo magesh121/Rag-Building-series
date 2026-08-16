@@ -46,20 +46,31 @@ Answer
 - nomic-embed-text
 
 ## ⚙️ Setup
-#1. Install Python dependencies
+
+### 1. Install Python dependencies
+
+```bash
 pip install -r requirements.txt
-#2. Install Ollama models
+```
+2. Install Ollama models
+```bash
 ollama pull qwen2.5
 ollama pull nomic-embed-text
-#3. Add your documents
+```
+4. Add your documents
 
 Place your PDF files inside:
 
 data/documents/
-#4. Run ingestion
+
+4. Run ingestion
+```bash
 python ingest.py
-#5. Ask questions
+```
+5. Ask questions
+```bash
 python rag.py
+```
 
 ## Project Structure
 
